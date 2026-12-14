@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/carzoo-car-dealer-marketplace-with-vin-decoding-php-script/sitemap.xml
